@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Xに投稿" style="color:#000"><defs>
+  <g id="moeneko-silhouette">
+    <!-- Rising flame, behind the cat: silhouette with two flowing tips -->
+    <path fill="currentColor" d="M116 105 C124 91 133 88 146 87 C153 86 159 83 162 77 C167 85 160 90 157 94 C154 99 160 102 166 99 C174 95 174 87 171 83 C167 77 169 69 178 65 C183 63 189 63 192 66 C183 68 181 73 184 80 C189 89 187 99 181 104 C177 108 177 116 184 117 C192 119 196 111 196 104 C204 115 200 128 192 135 C195 141 193 149 186 156 L173 153 L155 116 Z"/>
+    <!-- White contour gap between cat and flame -->
+    <path fill="#fff" d="M95 118 C98 104 105 101 111 107 L121 116 C130 113 140 112 149 115 L158 105 C165 100 171 104 174 117 L181 136 C189 140 190 153 185 160 L172 165 L104 164 Z"/>
+    <!-- Cat head, ears and rounded face -->
+    <path fill="currentColor" d="M80 135 C80 118 81 107 88 102 C92 99 100 106 111 117 C125 113 138 113 150 118 C161 106 168 101 172 104 C178 108 179 124 179 135 C185 143 186 152 182 162 C175 178 157 184 130 184 C105 184 87 180 79 165 C74 155 76 144 80 135 Z"/>
+    <!-- whiskers -->
+    <path d="M82 147 L66 141 M80 158 L65 160 M178 147 L194 141 M180 158 L195 161" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+</defs><g transform="translate(27 27) scale(8.42)"><path fill="currentColor" fill-rule="evenodd" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.829L0 1.154h7.594l5.243 6.932zm-1.29 19.49h2.039L6.486 3.24H4.298z"/></g></svg>

@@ -1,0 +1,117 @@
+{
+  "dataBaseUrl": "../",
+  "gtmContainerId": "GTM-T9WK38MS",
+  "shops": [],
+  "communityLinks": [
+    {
+      "name": {
+        "ja": "NYANVERSE",
+        "en": "NYANVERSE"
+      },
+      "links": [
+        {
+          "url": "https://apps.apple.com/jp/app/nyanverse/id6809664505",
+          "description": {
+            "ja": "iOS App",
+            "en": "iOS App"
+          }
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=jp.nyanverse.nyanverse_app",
+          "description": {
+            "ja": "Android App",
+            "en": "Android App"
+          }
+        },
+        {
+          "url": "https://www.youtube.com/@nyanverse-h6g",
+          "description": {
+            "ja": "YouTube Channel",
+            "en": "YouTube Channel"
+          }
+        }
+      ],
+      "description": {
+        "ja": "集めて燃やして盛り上がろう！ゲームでミームが熱くなる！",
+        "en": "Collect, burn, and get hyped! Turn up the meme heat with the game!"
+      },
+      "id": "nyanverse"
+    },
+    {
+      "name": {
+        "ja": "お得の貯金箱",
+        "en": "お得の貯金箱"
+      },
+      "links": [
+        {
+          "url": "https://otoku-chokinbako.com/about",
+          "description": {
+            "ja": "Web App",
+            "en": "Web App"
+          }
+        }
+      ],
+      "description": {
+        "ja": "値引きで得した金額が可視化される節約家計簿アプリ。アプリの利用実績に応じてBurnされる。",
+        "en": "A money-saving budgeting app that shows how much you've saved through discounts."
+      },
+      "id": "otoku-chorinbako"
+    }
+  ],
+  "operator": {
+    "links": [
+      {
+        "label": {
+          "ja": "広告掲載に関する関連記事はこちら。",
+          "en": "Related articles about advertising on this page can be found here."
+        },
+        "url": "https://happynap.net/rakuten-affiliate-how-commissions-work/"
+      }
+    ]
+  },
+  "burnRecordImage": {
+    "characters": [
+      "moeneko-1.png",
+      "moeneko-2.png",
+      "moeneko-3.png"
+    ],
+    "phrases": [
+      "Watching the MOE glow",
+      "NICE BURN!",
+      "LET’S NYACKING GO!",
+      "Always Feeling ATH!"
+    ]
+  },
+  "burnAddressIcons": [
+    {
+      "address": "3Mb2RDBinvuNetbKSpWr4wa35tez3wfdXbAEpB4tQ7yD",
+      "image": "moeneko.png",
+      "name": {
+        "ja": "モエネコ",
+        "en": "MOENEKO"
+      }
+    },
+    {
+      "address": "BVopXesxN6w3KAkVV2g1QkCGfZbvF1WETDqFnPD1VMae",
+      "image": "otoku-chokinbako.jpeg",
+      "name": {
+        "ja": "お得の貯金箱",
+        "en": "お得の貯金箱"
+      },
+      "communityLinkId": "otoku-chorinbako"
+    },
+    {
+      "address": "CSjHwEKqFVsdVVYD67ugZycn9Ktetrr1bFUwfKt7faN3",
+      "image": "nyanverse.jpeg",
+      "name": {
+        "ja": "NYANVERSE",
+        "en": "NYANVERSE"
+      },
+      "communityLinkId": "nyanverse"
+    }
+  ],
+  "historyAmountBar": {
+    "limitNyan": 10000000,
+    "floorNyan": 1000
+  }
+}

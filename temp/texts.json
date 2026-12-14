@@ -1,0 +1,1134 @@
+{
+  "meta": {
+    "title": {
+      "ja": "モエネコ -MOENEKO- β版",
+      "en": "MOENEKO β"
+    },
+    "loading": {
+      "ja": "モエネコを読み込んでいます。",
+      "en": "Loading Moeneko."
+    },
+    "description": {
+      "ja": "モエネコ。NYANの供給量とBURN履歴を、取得元・確認範囲とともに表示します。",
+      "en": "Moeneko: NYAN supply and burn history, with sources and coverage."
+    },
+    "socialDescription": {
+      "ja": "NYANの供給量とBURN履歴。",
+      "en": "NYAN supply and burn history."
+    },
+    "socialImageAlt": {
+      "ja": "モエネコと、炎と青い光で表したNYANのBURN状況。",
+      "en": "Moeneko alongside the NYAN burn status ring, glowing with flames and blue light."
+    }
+  },
+  "header": {
+    "menu": {
+      "label": {
+        "ja": "メニュー",
+        "en": "Menu"
+      },
+      "navigationLabel": {
+        "ja": "メイン",
+        "en": "Main navigation"
+      }
+    },
+    "skip": {
+      "ja": "供給状況へ移動",
+      "en": "Skip to supply status"
+    },
+    "language": {
+      "label": {
+        "ja": "言語",
+        "en": "Language"
+      },
+      "japanese": {
+        "ja": "JP",
+        "en": "JP"
+      },
+      "english": {
+        "ja": "EN",
+        "en": "EN"
+      }
+    }
+  },
+  "hero": {
+    "speech": {
+      "prefix": {
+        "ja": "$NYANの",
+        "en": "For $NYAN"
+      },
+      "main": {
+        "ja": "モエぐあいをみまもる",
+        "en": "Watching the MOE glow"
+      }
+    },
+    "beta": {
+      "ja": "β版",
+      "en": "BETA"
+    },
+    "title": {
+      "ja": "モエネコ",
+      "en": "MOENEKO"
+    },
+    "characterAlt": {
+      "ja": "炎をまとったモエネコ",
+      "en": "Moeneko with a flame on its back"
+    },
+    "scrollCue": {
+      "ja": "SCROLL TO NYACK",
+      "en": "SCROLL TO NYACK"
+    }
+  },
+  "burnStatus": {
+    "summary": {
+      "totalBurned": {
+        "ja": "累計BURN量",
+        "en": "Total burned"
+      },
+      "totalMinted": {
+        "ja": "累計Mint量",
+        "en": "Total minted"
+      },
+      "currentSupply": {
+        "ja": "現在の総供給量",
+        "en": "Current total supply"
+      },
+      "unit": {
+        "ja": "億 NYAN",
+        "en": "B NYAN"
+      }
+    },
+    "states": {
+      "checking": {
+        "ja": "検証中",
+        "en": "Checking"
+      },
+      "checkingHistory": {
+        "ja": "全期間の履歴を確認中",
+        "en": "Checking history"
+      },
+      "noObservation": {
+        "ja": "更新時刻：未取得",
+        "en": "Last observation: unavailable"
+      },
+      "loading": {
+        "ja": "データを確認しています",
+        "en": "Checking data"
+      },
+      "retained": {
+        "ja": "今回の数量取得に失敗 · 前回の観測値を表示",
+        "en": "Supply update failed · Showing the previous observation"
+      },
+      "awaitingSupply": {
+        "ja": "供給量からの算出待ち",
+        "en": "Awaiting supply data"
+      },
+      "inconsistent": {
+        "ja": "数量や基準時点に不整合",
+        "en": "Inconsistent amounts or reference slots"
+      },
+      "stale": {
+        "ja": " · 更新から48時間以上経過",
+        "en": " · More than 48 hours since observation"
+      },
+      "noSupply": {
+        "ja": "供給量を確認できません",
+        "en": "Supply could not be verified"
+      },
+      "hiddenRatio": {
+        "ja": "供給量を確認できないため、割合を表示していません。",
+        "en": "The ratio is hidden because supply could not be verified."
+      }
+    },
+    "title": {
+      "ja": "BURN状況",
+      "en": "BURN STATUS"
+    },
+    "donut": {
+      "subtitle": {
+        "ja": "%表示は、累計Mint量に対する累計BURN量の割合",
+        "en": "% shows total burned as a share of total minted."
+      },
+      "title": {
+        "ja": "NYANのBURN割合",
+        "en": "NYAN burn ratio"
+      },
+      "description": {
+        "ja": "累計Mint量1,000億と現在の総供給量からBURN割合を算出します。",
+        "en": "The burn ratio is calculated from 100 billion minted NYAN and current supply."
+      },
+      "checkingKicker": {
+        "ja": "BURN RATIO",
+        "en": "BURN RATIO"
+      },
+      "observedDescription": {
+        "ja": "{sample}BURN {percent}%。現在の総供給量と累計BURN量の2区分。",
+        "en": "{sample}BURN {percent}%. Current total supply and total burned."
+      },
+      "kicker": {
+        "ja": "BURNED",
+        "en": "BURNED"
+      }
+    },
+    "exact": {
+      "title": {
+        "ja": "正確な数量を確認",
+        "en": "Exact amounts"
+      },
+      "totalMinted": {
+        "ja": "累計Mint量：{amount}",
+        "en": "Total minted: {amount}"
+      },
+      "currentSupply": {
+        "ja": "現在の総供給量：{amount}",
+        "en": "Current total supply: {amount}"
+      },
+      "totalBurned": {
+        "ja": "累計BURN量：{amount}",
+        "en": "Total burned: {amount}"
+      }
+    },
+    "sharing": {
+      "post": {
+        "ja": "Xに投稿",
+        "en": "Post on X"
+      },
+      "copy": {
+        "ja": "画像をコピー",
+        "en": "Copy image"
+      },
+      "save": {
+        "ja": "画像を共有／保存",
+        "en": "Share / save image"
+      },
+      "hint": {
+        "ja": "BURN状況をXでシェアできます。画像をコピーしてからX投稿に貼り付けることもできます。",
+        "en": "You can share the BURN status on X. You can also copy the image and paste it into your X post."
+      },
+      "busy": {
+        "ja": "共有画像を作成しています…",
+        "en": "Creating the share image…"
+      },
+      "copied": {
+        "ja": "画像をコピーしました！",
+        "en": "Image copied!"
+      },
+      "saved": {
+        "ja": "画像を保存しました！",
+        "en": "Image saved!"
+      },
+      "unsupported": {
+        "ja": "このブラウザでは画像をコピーできません。「画像を共有／保存」をご利用ください。",
+        "en": "Image copying is unavailable in this browser. Use “Share / save image” instead."
+      },
+      "failed": {
+        "ja": "画像を作成できませんでした。",
+        "en": "Could not create the image."
+      },
+      "unavailable": {
+        "ja": "数量データの取得後に画像を作成できます。",
+        "en": "Images are available after supply data has loaded."
+      },
+      "postText": {
+        "ja": "$NYANのモエぐあいをみまもる。\nモエネコ #NYAN #モエネコ",
+        "en": "Watching the $NYAN moe glow.\nMoeneko #NYAN #Moeneko"
+      },
+      "shared": {
+        "ja": "共有メニューでの操作が完了しました。",
+        "en": "The share dialog has finished."
+      },
+      "cancelled": {
+        "ja": "共有をキャンセルしました。",
+        "en": "Sharing cancelled."
+      },
+      "ready": {
+        "ja": "画像を準備しました。もう一度ボタンを押して共有メニューを開いてください。",
+        "en": "Image ready. Press the button again to open the share menu."
+      },
+      "open": {
+        "ja": "共有メニューを開く",
+        "en": "Open share menu"
+      }
+    }
+  },
+  "burnHistory": {
+    "overview": {
+      "title": {
+        "ja": "BURN履歴の概要",
+        "en": "Burn history overview"
+      },
+      "labels": {
+        "count": {
+          "ja": "BURN履歴の件数",
+          "en": "Burn records"
+        }
+      },
+      "count": {
+        "ja": "{count} 件",
+        "en": "{count} records"
+      },
+      "states": {
+        "loadedCsv": {
+          "ja": "CSV読み込み済み。RPC更新時刻は未取得です。",
+          "en": "CSV loaded; RPC update time is unavailable."
+        }
+      }
+    },
+    "transactions": {
+      "title": {
+        "ja": "BURN履歴の一覧",
+        "en": "Burn transactions"
+      },
+      "order": {
+        "ja": "新しい記録から表示 · JST",
+        "en": "Newest first · UTC"
+      },
+      "controls": {
+        "pageSize": {
+          "ja": "表示件数",
+          "en": "Rows per page"
+        },
+        "page": {
+          "ja": "ページ指定",
+          "en": "Page"
+        },
+        "go": {
+          "ja": "移動",
+          "en": "Go"
+        },
+        "first": {
+          "ja": "最初",
+          "en": "First"
+        },
+        "last": {
+          "ja": "最後",
+          "en": "Last"
+        },
+        "previous": {
+          "ja": "← 前へ",
+          "en": "← Previous"
+        },
+        "next": {
+          "ja": "次へ →",
+          "en": "Next →"
+        },
+        "recordMenu": {
+          "ja": "このBURNの操作メニュー",
+          "en": "Actions for this burn"
+        }
+      },
+      "columns": {
+        "time": {
+          "ja": "BURN日時",
+          "en": "Burn time (UTC)"
+        },
+        "amount": {
+          "ja": "数量（NYAN）",
+          "en": "Amount (NYAN)"
+        },
+        "transaction": {
+          "ja": "取引",
+          "en": "Transaction"
+        },
+        "share": {
+          "ja": "シェア",
+          "en": "Share"
+        }
+      },
+      "states": {
+        "failed": {
+          "ja": "履歴を取得できません。",
+          "en": "History could not be loaded."
+        },
+        "noLink": {
+          "ja": "リンクなし",
+          "en": "No link"
+        }
+      },
+      "accessibility": {
+        "transaction": {
+          "ja": "{date}の取引をSolscanで確認",
+          "en": "View transaction on Solscan: {date}"
+        }
+      },
+      "pagination": {
+        "summary": {
+          "ja": "{count}件 · {page} / {pages}",
+          "en": "{count} records · {page} / {pages}"
+        }
+      },
+      "sharing": {
+        "postText": {
+          "ja": "{amount} NYAN BURNED!\n{date} JST\nhttps://happynap.net/moeneko/\n#NYAN #モエネコ",
+          "en": "{amount} NYAN BURNED!\n{date} UTC\nhttps://happynap.net/moeneko/\n#NYAN #Moeneko"
+        },
+        "dateLabel": {
+          "ja": "BURN日時",
+          "en": "BURN DATE"
+        },
+        "transactionLabel": {
+          "ja": "取引",
+          "en": "Transaction"
+        },
+        "context": {
+          "ja": "{date} JST · {amount} NYAN",
+          "en": "{date} UTC · {amount} NYAN"
+        },
+        "cardTitle": {
+          "ja": "$NYAN BURN RECORD",
+          "en": "$NYAN BURN RECORD"
+        }
+      },
+      "addressIcon": {
+        "ja": "BURN実行権限アドレス：{address}",
+        "en": "Burn authority: {address}"
+      }
+    },
+    "chart": {
+      "notes": {
+        "supply": {
+          "ja": "総供給量は収録BURN履歴から再構成（実線）。",
+          "en": "Supply is reconstructed from recorded burns (solid line)."
+        },
+        "supplyHidden": {
+          "ja": "総供給量の重ね合わせはオフです。",
+          "en": "Supply overlay is hidden."
+        },
+        "interaction": {
+          "ja": "点にカーソルを合わせるか、タップすると数量を確認できます。",
+          "en": "Hover over or tap a marker to see the amount."
+        },
+        "event": {
+          "ja": "各点は1件のBURN。",
+          "en": "Each marker shows one burn."
+        },
+        "day": {
+          "ja": "各点は収録BURNの日次合計。",
+          "en": "Each marker shows a daily burn total."
+        },
+        "month": {
+          "ja": "各点は収録BURNの月次合計。",
+          "en": "Each marker shows a monthly burn total."
+        },
+        "log": {
+          "ja": "対数軸（等間隔は同じ倍率）。",
+          "en": "Log scale: equal spacing represents equal ratios."
+        },
+        "linear": {
+          "ja": "線形軸。",
+          "en": "Linear scale."
+        }
+      },
+      "controls": {
+        "marker": {
+          "ja": "ドット",
+          "en": "Markers"
+        },
+        "supplyOverlay": {
+          "ja": "総供給量を重ねる（右軸）",
+          "en": "Show total supply (right axis)"
+        },
+        "group": {
+          "ja": "集計",
+          "en": "Group by"
+        },
+        "period": {
+          "ja": "期間",
+          "en": "Period"
+        },
+        "scale": {
+          "ja": "縦軸",
+          "en": "Scale"
+        }
+      },
+      "options": {
+        "marker": {
+          "flame": {
+            "ja": "炎",
+            "en": "Flame"
+          },
+          "circle": {
+            "ja": "丸",
+            "en": "Circle"
+          }
+        },
+        "group": {
+          "event": {
+            "ja": "個別BURN",
+            "en": "Each burn"
+          },
+          "day": {
+            "ja": "日次合計",
+            "en": "Daily total"
+          },
+          "month": {
+            "ja": "月次合計",
+            "en": "Monthly total"
+          }
+        },
+        "period": {
+          "all": {
+            "ja": "全期間",
+            "en": "All time"
+          },
+          "since2026": {
+            "ja": "2026年以降",
+            "en": "Since 2026"
+          },
+          "recent": {
+            "ja": "収録末尾の90日",
+            "en": "Last 90 recorded days"
+          }
+        },
+        "scale": {
+          "log": {
+            "ja": "対数",
+            "en": "Logarithmic"
+          },
+          "linear": {
+            "ja": "線形",
+            "en": "Linear"
+          }
+        }
+      },
+      "legend": {
+        "burn": {
+          "ja": "BURN量（左軸）",
+          "en": "Burn amount (left axis)"
+        }
+      },
+      "title": {
+        "ja": "BURN履歴のグラフ",
+        "en": "Burn history chart"
+      },
+      "accessibility": {
+        "description": {
+          "ja": "BURN量と総供給量の時系列グラフ。左軸はBURN量、右軸は総供給量。正確な数量は下の履歴一覧で確認できます。",
+          "en": "Burn amounts and total supply over time. Left axis: burns; right axis: total supply. Exact amounts are in the table below."
+        },
+        "summary": {
+          "ja": "左軸はBURN量。{overlay}",
+          "en": "Burn history on the left axis. {overlay}"
+        },
+        "overlay": {
+          "ja": "右軸は総供給量。",
+          "en": "Total supply on the right axis."
+        },
+        "hidden": {
+          "ja": "総供給量は非表示または未取得。",
+          "en": "Supply overlay hidden or unavailable."
+        }
+      },
+      "units": {
+        "billion": {
+          "ja": "B",
+          "en": "B"
+        },
+        "million": {
+          "ja": "M",
+          "en": "M"
+        },
+        "thousand": {
+          "ja": "K",
+          "en": "K"
+        },
+        "oku": {
+          "ja": "億",
+          "en": "億"
+        },
+        "man": {
+          "ja": "万",
+          "en": "万"
+        }
+      },
+      "axes": {
+        "burn": {
+          "ja": "BURN量 / NYAN",
+          "en": "BURN / NYAN"
+        },
+        "supply": {
+          "ja": "総供給量 / NYAN",
+          "en": "SUPPLY / NYAN"
+        },
+        "supplyUnit": {
+          "ja": "億",
+          "en": "B"
+        }
+      },
+      "selection": {
+        "labels": {
+          "reconstructed": {
+            "ja": "総供給量（再構成）",
+            "en": "Supply (reconstructed)"
+          },
+          "observed": {
+            "ja": "総供給量（実測）",
+            "en": "Total supply (observed)"
+          },
+          "burn": {
+            "ja": "BURN",
+            "en": "BURN"
+          }
+        },
+        "format": {
+          "ja": "{kind} · {date} JST · {amount} NYAN{count}",
+          "en": "{kind} · {date} UTC · {amount} NYAN{count}"
+        },
+        "count": {
+          "ja": "（{count}件）",
+          "en": " ({count} burns)"
+        }
+      },
+      "states": {
+        "markerUnavailable": {
+          "ja": "マーカー画像を読み込めません。",
+          "en": "Marker image unavailable."
+        }
+      }
+    },
+    "title": {
+      "ja": "BURN履歴",
+      "en": "BURN HISTORY"
+    },
+    "states": {
+      "loadFailed": {
+        "ja": "データを取得・確認できませんでした。時間をおいて再読み込みしてください。",
+        "en": "Unable to retrieve or verify data. Please try again later."
+      }
+    },
+    "explorer": {
+      "ja": "Solscanで確認 ↗",
+      "en": "View on Solscan ↗"
+    }
+  },
+  "nyacking": {
+    "words": {
+      "middle": {
+        "ja": "NYACKING",
+        "en": "NYACKING"
+      },
+      "last": {
+        "ja": "GO!",
+        "en": "GO!"
+      },
+      "first": {
+        "ja": "LET’S",
+        "en": "LET’S"
+      }
+    },
+    "accessibilityLabel": {
+      "ja": "LET'S NYACKING GO!",
+      "en": "LET'S NYACKING GO!"
+    }
+  },
+  "parade": {
+    "title": {
+      "ja": "Always Feeling ATH",
+      "en": "Always Feeling ATH"
+    }
+  },
+  "moenekoBurns": {
+    "id": "moeneko-burns",
+    "title": {
+      "ja": "モエネコのBURN実績",
+      "en": "MOENEKO BURN RECORDS"
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": {
+          "ja": "モエネコでのBURN実績です。今後も先立つものがあれば「モエネコ」らしく応援していく予定です😆",
+          "en": "If funds allow, I’d love to keep supporting $NYAN in true Moeneko style! 😆"
+        }
+      },
+      {
+        "type": "image",
+        "src": "assets/images/moeneko-burn-record-sample.png",
+        "alt": {
+          "ja": "2026-11-24 222,222.22 NYAN BURNED",
+          "en": "2026-11-24 222,222.22 NYAN BURNED"
+        },
+        "caption": {
+          "ja": "2026-11-24 222,222.22 NYAN BURNED",
+          "en": "2026-11-24 222,222.22 NYAN BURNED"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "ja": "モエネコ公開記念の宣伝 ＆ 手順確認用のBURN🔥です。",
+          "en": "A $NYAN BURN to celebrate and promote Moeneko’s launch—and to test the burn process! 🔥"
+        }
+      }
+    ],
+    "sections": []
+  },
+  "relatedLinks": {
+    "title": {
+      "ja": "$NYANコミュニティ関連",
+      "en": "$NYAN COMMUNITY LINKS"
+    },
+    "description": {
+      "ja": "$NYANコミュニティのプロジェクト",
+      "en": "Projects from the $NYAN community"
+    }
+  },
+  "shopping": {
+    "visit": {
+      "ja": "{title}に行く！",
+      "en": "Visit {title}!"
+    },
+    "advertising": {
+      "ja": "このページの広告収益は「モエネコ」にちなんだ個人的な$NYANの応援のために使用予定です。BURNする場合には実績を適時公開予定です。使途や成果等を保証するものではありません。興味・感心を持っていただけるものがありましたらご利用ください。",
+      "en": "Advertising revenue from this page is intended to be used to personally support $NYAN in the spirit of Moeneko. If any token burns are carried out, the results will be disclosed in a timely manner. No guarantees are made regarding how the revenue will be used or what outcomes will be achieved. If you find anything that interests you, please feel free to check it out."
+    },
+    "title": {
+      "ja": "オススメのサービス（広告）",
+      "en": "Recommended Services (Advertisement)"
+    },
+    "empty": {
+      "ja": "ECリンクは準備中です。",
+      "en": "Shopping links are coming soon."
+    },
+    "advertisingNotice": {
+      "ja": "広告・アフィリエイトリンクを掲載する場合は、その旨を表示します。",
+      "en": "Advertising and affiliate links will be identified when included."
+    }
+  },
+  "about": {
+    "id": "about",
+    "title": {
+      "ja": "モエネコについて",
+      "en": "ABOUT MOENEKO"
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": {
+          "ja": "モエぐあいをみまもる",
+          "en": "Watching the moe glow"
+        },
+        "variant": "lead"
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "ja": "$NYANのBURNの「燃え」。$NYANエコシステムの尊さの「萌え」。あたたかい炎をまとったモエネコとともに、ふたつの「モエぐあい」を見守ります。",
+          "en": "“Moe” evokes both the burning of $NYAN tokens and affection for the precious $NYAN ecosystem. Together with Moeneko, wrapped in warm flames, we watch over both kinds of “moe.”"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "ja": "「萌え」は古いかもしれませんが、まぁ語呂で…。",
+          "en": "The term 'moe' might be a bit dated, but hey, it has a nice ring to it..."
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "operator",
+        "title": {
+          "ja": "運営",
+          "en": "Operator"
+        },
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": {
+              "ja": "このWebページ（モエネコ）は、個人ブログ「朝から昼寝」のコンテンツの一部として公開しています。",
+              "en": "This page (Moeneko) is published as part of the personal blog “朝から昼寝” (Asa kara Hirune)."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": {
+              "ja": "このページ「モエネコ」に設置された広告等による収益は個別に集計され（※）、実質的に利益が残らないくらいの目安で「モエネコ」にちなんだ個人的な$NYANの応援のために使用予定です。BURNする場合には実績を適時公開予定です。使途や成果等を保証するものではありません。興味・感心を持っていただけるものがありましたらご利用ください。",
+              "en": "Revenue generated from advertisements and other promotional content on this Moeneko page will be tracked separately (*). The intention is to use it to personally support $NYAN in the spirit of Moeneko, aiming to leave little to no profit after expenses. If any token burns are carried out, the results will be disclosed in a timely manner. No guarantees are made regarding how the revenue will be used or what outcomes will be achieved. If you find anything that interests you, please feel free to check it out."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": {
+              "ja": "※「朝から昼寝」のモエネコ以外のコンテンツとは別で集計",
+              "en": "* Revenue is tracked separately from content other than Moeneko on the blog \"Asa kara Hirune\" (朝から昼寝)."
+            }
+          },
+          {
+            "type": "links",
+            "source": "operator.links"
+          }
+        ]
+      },
+      {
+        "id": "burn-data",
+        "title": {
+          "ja": "BURNデータの表示",
+          "en": "BURN DATA"
+        },
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": {
+              "ja": "BURN状況では、累計Mint量1,000億と現在の総供給量の差から累計BURN量を求めて表示しています。$NYANは発行権限（Mint Authority）が放棄されていることを確認済みです。",
+              "en": "Burn status shows total burned as 100 billion minted minus current supply. NYAN’s mint authority has been confirmed revoked."
+            }
+          },
+          {
+            "type": "paragraph",
+            "text": {
+              "ja": "BURN履歴では、数量がゼロでないBurn / BurnCheckedの成功した個別の実績データを取得、表示しています。別プログラム経由の内部命令も含め、デッドアドレスへの通常送金は含みません。",
+              "en": "Burn history shows successful, non-zero Burn / BurnChecked instructions, including inner instructions from other programs. Ordinary transfers to dead addresses are excluded."
+            }
+          }
+        ]
+      },
+      {
+        "id": "data-sources",
+        "title": {
+          "ja": "BURN履歴データ取得方法",
+          "en": "How burn history is collected"
+        },
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": {
+              "ja": "一括取得した過去のBURN履歴と、その履歴以降に逐次取得する新たなBURN履歴のデータを統合しています。",
+              "en": "Bulk historical burns and subsequently monitored burns are combined into one history."
+            }
+          },
+          {
+            "type": "status",
+            "source": "acquisition"
+          },
+          {
+            "type": "status",
+            "source": "coverage-note"
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": {
+          "ja": "稼働状況",
+          "en": "Operational status"
+        },
+        "blocks": [
+          {
+            "type": "status",
+            "source": "supply-update"
+          },
+          {
+            "type": "status",
+            "source": "monitoring-update"
+          },
+          {
+            "type": "status",
+            "source": "history-reconciliation"
+          }
+        ]
+      },
+      {
+        "id": "precautions",
+        "title": {
+          "ja": "注意事項",
+          "en": "Please note"
+        },
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": {
+              "ja": "このページは、特定の金融商品や銘柄等、投資性がありそうな商品／サービス等をオススメするものではありません。「モエぐあい」をお楽しみください。",
+              "en": "This page does not recommend any particular financial product, asset, or product or service with investment potential. Enjoy watching the moe glow."
+            }
+          }
+        ]
+      },
+      {
+        "id": "token",
+        "title": {
+          "ja": "$NYAN（Solana）",
+          "en": "$NYAN (Solana)"
+        },
+        "blocks": [
+          {
+            "type": "status",
+            "source": "token-address"
+          }
+        ]
+      }
+    ],
+    "dynamic": {
+      "dataSources": {
+        "states": {
+          "loading": {
+            "ja": "取得範囲を読み込んでいます。",
+            "en": "Loading coverage."
+          },
+          "failed": {
+            "ja": "現在、データを取得・確認できません。数値は表示していません。",
+            "en": "Data could not be verified. Values are not displayed."
+          },
+          "notStarted": {
+            "ja": "差分監視はまだ開始していません。",
+            "en": "Continuous monitoring has not started."
+          },
+          "empty": {
+            "ja": "履歴データはまだ収録されていません。未収録をBURNゼロとは扱いません。",
+            "en": "No history has been recorded. Unrecorded periods are not treated as zero burns."
+          }
+        },
+        "overlap": {
+          "ja": "過去のBURN履歴と差分監視の期間は重なっており、それらの間にBURN履歴の欠損はなく、また二重計上も無いように処理しています。",
+          "en": "Historical burns and continuous monitoring overlap, leaving no gap between their coverage periods. Overlapping transactions are counted only once."
+        },
+        "pastBurns": {
+          "ja": "過去のBURN履歴：Solscanで一括取得したCSV（少額除外OFF、{from} 〜 {through} JST）。CSV内の各取引をRPCで取得し、成功したBURN命令の数量とCSVの数量が一致することを確認済み。",
+          "en": "Past burns: Solscan CSV (low-value filter OFF, {from} – {through} UTC). Each transaction was retrieved through RPC and its successful burn instruction amounts were verified against the CSV."
+        },
+        "monitoringStart": {
+          "ja": "差分監視の開始：{date} JST。",
+          "en": "Continuous monitoring begins: {date} UTC."
+        }
+      },
+      "operations": {
+        "reconciliation": {
+          "matched": {
+            "ja": "履歴合計は累計BURN量と一致しています。",
+            "en": "Recorded burns match the supply-derived burn total."
+          },
+          "unavailable": {
+            "ja": "履歴合計は未照合です。",
+            "en": "History totals have not been reconciled."
+          },
+          "pending": {
+            "ja": "履歴の取り込み待ち：累計BURNとの差 {amount} NYAN。",
+            "en": "History catching up: {amount} NYAN difference from the supply-derived total."
+          },
+          "mismatch": {
+            "ja": "履歴の数量差あり：累計BURN − 履歴合計 = {amount} NYAN。",
+            "en": "History amount mismatch: total burned minus recorded burns = {amount} NYAN."
+          },
+          "differentDate": {
+            "ja": "取得時点が異なるため、履歴合計の照合を保留しています。",
+            "en": "Reconciliation is pending because observation times differ."
+          },
+          "noSupply": {
+            "ja": "供給量を取得できないため、履歴合計は未照合です。",
+            "en": "History is unreconciled because supply is unavailable."
+          },
+          "failed": {
+            "ja": "履歴取得に失敗しました。確認済みの履歴を表示しています。{result}",
+            "en": "History acquisition failed. Showing previously verified history. {result}"
+          },
+          "partial": {
+            "ja": "履歴は順次取り込み中です。{result}",
+            "en": "History synchronization is in progress. {result}"
+          }
+        },
+        "supplyLastSuccess": {
+          "ja": "直近の総供給量の取得：{date}。",
+          "en": "Last successful supply acquisition: {date}."
+        },
+        "historyLastUpdate": {
+          "ja": "直近の差分監視：{date}。",
+          "en": "Last history check: {date}."
+        },
+        "states": {
+          "supplyFailure": {
+            "ja": " · 今回の数量取得に失敗したため前回値を表示しています。",
+            "en": " · Supply update failed; showing the previous observation."
+          },
+          "stale": {
+            "ja": " · 更新から48時間以上経過しています。",
+            "en": " · More than 48 hours since observation."
+          }
+        }
+      },
+      "token": {
+        "title": {
+          "ja": "$NYAN（Solana）",
+          "en": "$NYAN (Solana)"
+        },
+        "mintLabel": {
+          "ja": "対象Mint：",
+          "en": "Mint address: "
+        },
+        "mintAddress": {
+          "ja": "FpECzw6x8RG4VBXfnVg3UJd8pq9CCxJUSWCKb4gebq8B",
+          "en": "FpECzw6x8RG4VBXfnVg3UJd8pq9CCxJUSWCKb4gebq8B"
+        }
+      }
+    }
+  },
+  "footer": {
+    "privacy": {
+      "ja": "プライバシーポリシー等",
+      "en": "Privacy policy"
+    },
+    "advertising": {
+      "ja": "広告掲載ポリシー",
+      "en": "Advertising policy"
+    },
+    "contact": {
+      "ja": "お問い合わせ",
+      "en": "Contact"
+    },
+    "label": {
+      "ja": "フッター",
+      "en": "Footer"
+    },
+    "copyright": {
+      "ja": "© happynap.",
+      "en": "© happynap."
+    }
+  },
+  "common": {
+    "roundedDown": {
+      "ja": "小数部省略",
+      "en": "Rounded down"
+    },
+    "loadingData": {
+      "ja": "データを読み込んでいます。",
+      "en": "Loading data."
+    },
+    "loading": {
+      "ja": "読み込み中",
+      "en": "Loading"
+    },
+    "comingSoon": {
+      "ja": "リンク準備中",
+      "en": "Coming soon"
+    },
+    "states": {
+      "unverified": {
+        "ja": "確認不能",
+        "en": "Unverified"
+      },
+      "pending": {
+        "ja": "確認待ち",
+        "en": "Pending"
+      },
+      "unavailable": {
+        "ja": "取得不能",
+        "en": "Unavailable"
+      },
+      "notObserved": {
+        "ja": "未取得",
+        "en": "Not observed"
+      },
+      "unconfirmed": {
+        "ja": "未確定",
+        "en": "Pending"
+      },
+      "dataUnavailable": {
+        "ja": "データを取得できません",
+        "en": "Data unavailable"
+      },
+      "retry": {
+        "ja": "時間をおいて再読み込みしてください",
+        "en": "Please try again later"
+      },
+      "review": {
+        "ja": "データの再確認が必要です",
+        "en": "Data needs review"
+      },
+      "emptyPeriod": {
+        "ja": "この期間の収録データはありません。",
+        "en": "No records in this period."
+      }
+    },
+    "javascriptRequired": {
+      "ja": "データ表示にはJavaScriptが必要です。",
+      "en": "JavaScript is required to display data."
+    },
+    "nyanAmount": {
+      "ja": "{amount} NYAN",
+      "en": "{amount} NYAN"
+    },
+    "lastUpdated": {
+      "ja": "LAST UPDATED / {date} JST",
+      "en": "LAST UPDATED / {date} UTC"
+    },
+    "backToTop": {
+      "label": {
+        "ja": "TOP",
+        "en": "TOP"
+      },
+      "accessibilityLabel": {
+        "ja": "ページの最上部へ戻る",
+        "en": "Back to the top of the page"
+      }
+    }
+  },
+  "latestBurn": {
+    "title": {
+      "ja": "最新のBURN",
+      "en": "Latest BURN"
+    },
+    "imageAlt": {
+      "ja": "直近48時間以内の最新BURNの記録画像",
+      "en": "Image of the latest BURN recorded within the past 48 hours"
+    }
+  },
+  "adSlider": {
+    "label": {
+      "ja": "広告",
+      "en": "Advertisement"
+    },
+    "select": {
+      "ja": "広告の切り替え",
+      "en": "Select an advertisement"
+    },
+    "show": {
+      "ja": "{title}を表示",
+      "en": "Show {title}"
+    }
+  },
+  "sharingHelp": {
+    "title": {
+      "ja": "共有・保存の使い方",
+      "en": "Sharing and saving"
+    },
+    "postTitle": {
+      "ja": "X投稿",
+      "en": "Post on X"
+    },
+    "saveTitle": {
+      "ja": "画像を保存",
+      "en": "Save image"
+    },
+    "close": {
+      "ja": "閉じる",
+      "en": "Close"
+    },
+    "other": {
+      "ja": "その他の投稿方法",
+      "en": "Other posting options"
+    },
+    "mobile": {
+      "post": {
+        "ja": "ボタンを押し、共有先でXを選択すると、Xに画像付きで投稿できます。",
+        "en": "Tap the button and select X to post with an image."
+      },
+      "save": {
+        "ja": "ボタンを押し、画像の保存先を選択してください。",
+        "en": "Tap the button and choose where to save the image."
+      }
+    },
+    "desktop": {
+      "post": {
+        "ja": "「画像のコピー」ボタンを押してから「X投稿」ボタンを押すと、開いたXの投稿画面に画像を貼り付けて投稿できます。",
+        "en": "Click Copy image, then Post on X. Paste the image into the X composer to post."
+      },
+      "save": {
+        "ja": "「画像の共有／保存」ボタンを押し、画像の保存先を選択してください。",
+        "en": "Click Share / save image and choose where to save the image."
+      }
+    },
+    "showOther": {
+      "ja": "その他の投稿方法を表示",
+      "en": "Show other posting options"
+    }
+  }
+}

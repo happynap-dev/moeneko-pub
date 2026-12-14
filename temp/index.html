@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" data-copy-content="meta.description" content="モエネコ。NYANの供給量とBURN履歴を、取得元・確認範囲とともに表示します。">
+<meta name="theme-color" content="#f7f4ec"><meta property="og:title" data-copy-content="hero.title" content="モエネコ"><meta property="og:description" data-copy-content="meta.socialDescription" content="NYANの供給量とBURN履歴。">
+<link rel="canonical" href="https://happynap.net/moeneko/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://happynap.net/moeneko/">
+<meta property="og:site_name" data-copy-content="hero.title" content="モエネコ">
+<meta property="og:image" content="https://happynap.net/moeneko/assets/images/og-moeneko-1200x630.png">
+<meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" data-copy-content="meta.socialImageAlt" content="モエネコと、炎と青い光で表したNYANのBURN状況。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" data-copy-content="hero.title" content="モエネコ">
+<meta name="twitter:description" data-copy-content="meta.socialDescription" content="NYANの供給量とBURN履歴。">
+<meta name="twitter:image" content="https://happynap.net/moeneko/assets/images/og-moeneko-1200x630.png">
+<meta name="twitter:image:alt" data-copy-content="meta.socialImageAlt" content="モエネコと、炎と青い光で表したNYANのBURN状況。">
+<title data-static-copy="meta.title">モエネコ -MOENEKO- β版</title><link rel="icon" href="assets/images/favicon-cat.png?v=release-3" type="image/png">
+<link rel="stylesheet" href="css/style.css?v=divider-41"><link rel="stylesheet" href="css/donut.css?v=note-39"><link rel="stylesheet" href="css/single-page.css">
+<script type="module" src="js/app.js?v=history-clean-112"></script><link rel="stylesheet" href="css/scroll-design.css?v=history-clean-112"><script type="module" src="js/scroll-design.mjs?v=utc-69"></script><style>/* Temporary hosting: advertisements disabled. */
+#shopping,#ad-slider{display:none!important}
+</style></head><body><div id="app"><p class="initial-message" data-static-copy="meta.loading">モエネコを読み込んでいます。</p></div>
+<template id="page-content">    <section id="burn" class="burn-section"><div class="wrap">
+      <div class="burn-history-sheet paper-note"><div class="section-heading"><div><h2>{{copy:burnHistory.title}}</h2></div><a href="https://solscan.io/token/FpECzw6x8RG4VBXfnVg3UJd8pq9CCxJUSWCKb4gebq8B" target="_blank" rel="noopener noreferrer">{{copy:burnHistory.explorer}}</a></div>
+      <div class="history-summary"><h3>{{copy:burnHistory.overview.title}}</h3><p id="load-status" role="status" aria-live="polite">{{copy:common.loadingData}}</p>
+
+      <div class="stats">
+        <article><h3>{{copy:burnStatus.summary.totalBurned}}</h3><p id="burn-total" class="number">—</p><p class="stat-note">{{copy:common.roundedDown}}</p></article>
+        <article><h3>{{copy:burnStatus.summary.currentSupply}}</h3><p id="supply-total" class="number">{{copy:common.states.notObserved}}</p><p class="stat-note">{{copy:common.roundedDown}}</p></article>
+        <article><h3>{{copy:burnHistory.overview.labels.count}}</h3><p id="burn-count" class="number">—</p></article>
+      </div>
+      </div><div class="chart-poster"><div class="chart-heading"><h3 id="chart-title">{{copy:burnHistory.chart.title}}</h3><div class="controls"><label>{{copy:burnHistory.chart.controls.group}}<select id="group"><option value="event">{{copy:burnHistory.chart.options.group.event}}</option><option value="day">{{copy:burnHistory.chart.options.group.day}}</option><option value="month">{{copy:burnHistory.chart.options.group.month}}</option></select></label><label>{{copy:burnHistory.chart.controls.period}}<select id="period"><option value="all">{{copy:burnHistory.chart.options.period.all}}</option><option value="2026">{{copy:burnHistory.chart.options.period.since2026}}</option><option value="90">{{copy:burnHistory.chart.options.period.recent}}</option></select></label><label>{{copy:burnHistory.chart.controls.marker}}<select id="marker-style"><option value="flame">{{copy:burnHistory.chart.options.marker.flame}}</option><option value="circle">{{copy:burnHistory.chart.options.marker.circle}}</option></select></label><label>{{copy:burnHistory.chart.controls.scale}}<select id="scale"><option value="log">{{copy:burnHistory.chart.options.scale.log}}</option><option value="linear">{{copy:burnHistory.chart.options.scale.linear}}</option></select></label></div></div>
+      <div class="chart-legend"><span class="burn-series">{{copy:burnHistory.chart.legend.burn}}</span><label class="supply-toggle"><input id="show-supply" type="checkbox" checked><span>{{copy:burnHistory.chart.controls.supplyOverlay}}</span></label></div>
+      <div class="chart-wrap"><canvas id="burn-chart" role="img" aria-label="{{copy:burnHistory.chart.accessibility.description}}"></canvas></div>
+      <p id="chart-caption" class="muted"></p><p id="supply-caption" class="muted"></p><p id="chart-detail" class="chart-detail" aria-live="polite">{{copy:burnHistory.chart.notes.interaction}}</p>
+
+      </div><div class="history-poster"><div class="history-heading"><h3>{{copy:burnHistory.transactions.title}}</h3><p class="muted">{{copy:burnHistory.transactions.order}}</p></div>
+      <div class="history-tools"><label>{{copy:burnHistory.transactions.controls.pageSize}}<select id="page-size"><option value="10">10</option><option value="25">25</option><option value="50">50</option><option value="100">100</option></select></label><form id="page-jump-form"><label>{{copy:burnHistory.transactions.controls.page}}<input id="page-jump" type="number" min="1" step="1" value="1" required inputmode="numeric"></label><button type="submit">{{copy:burnHistory.transactions.controls.go}}</button></form></div><div class="table-wrap"><table class="history-table"><thead><tr><th scope="col">{{copy:burnHistory.transactions.columns.time}}</th><th scope="col">{{copy:burnHistory.transactions.columns.amount}}</th><th scope="col">{{copy:burnHistory.transactions.columns.share}}</th><th scope="col">{{copy:burnHistory.transactions.columns.transaction}}</th></tr></thead><tbody id="history"><tr><td colspan="4">{{copy:common.loading}}</td></tr></tbody></table></div><p id="record-share-feedback" class="record-share-feedback" role="status" aria-live="polite"></p>
+      <div class="pagination"><button id="first-page" type="button">{{copy:burnHistory.transactions.controls.first}}</button><button id="previous" type="button" disabled>{{copy:burnHistory.transactions.controls.previous}}</button><p id="page-status" aria-live="polite"></p><button id="next" type="button" disabled>{{copy:burnHistory.transactions.controls.next}}</button><button id="last-page" type="button">{{copy:burnHistory.transactions.controls.last}}</button></div>
+    </div></div></div></section>
+    <section id="method" class="about wrap"><h2>{{copy:about.title}}</h2><div id="about-content"></div></section>
+    <section id="shopping" class="shopping"><div class="wrap"><h2>{{copy:shopping.title}}</h2><p class="shop-note">{{copy:shopping.empty}}</p><div id="shop-links" class="shops"></div></div></section>
+</template><noscript data-static-copy="common.javascriptRequired">データ表示にはJavaScriptが必要です。</noscript></body></html>
