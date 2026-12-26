@@ -3508,57 +3508,64 @@
         "cumulativeRecordedBurnedRaw": "50688662478719362",
         "sourceEventCount": 1,
         "basis": "recorded-burns"
+      },
+      {
+        "blockTime": 1798292965,
+        "rawSupply": "49311336481017704",
+        "cumulativeRecordedBurnedRaw": "50688663518982296",
+        "sourceEventCount": 1,
+        "basis": "recorded-burns"
       }
     ],
     "reconciliation": {
       "status": "matched",
-      "supplyObservedAt": "2026-12-26T08:47:50.546084+00:00",
-      "supplyAsOfSlot": 486135672,
-      "expectedCurrentSupplyRaw": "49311337521280638",
-      "reconstructedLastSupplyRaw": "49311337521280638",
+      "supplyObservedAt": "2026-12-26T16:29:20.248985+00:00",
+      "supplyAsOfSlot": 486263953,
+      "expectedCurrentSupplyRaw": "49311336481017704",
+      "reconstructedLastSupplyRaw": "49311336481017704",
       "matchesCurrentSupply": true
     }
   },
-  "generatedAt": "2026-12-26T08:48:58.403048+00:00",
+  "generatedAt": "2026-12-26T16:29:54.828875+00:00",
   "updateResults": {
     "supply": {
       "status": "success",
-      "attemptedAt": "2026-12-26T08:47:48.778213+00:00",
+      "attemptedAt": "2026-12-26T16:29:18.603018+00:00",
       "processedSignatures": 0,
       "errorCode": null,
-      "lastSuccessfulAt": "2026-12-26T08:47:48.778213+00:00"
+      "lastSuccessfulAt": "2026-12-26T16:29:18.603018+00:00"
     },
     "history": {
       "status": "success",
-      "attemptedAt": "2026-12-26T08:47:50.611498+00:00",
-      "processedSignatures": 46,
+      "attemptedAt": "2026-12-26T16:29:20.340715+00:00",
+      "processedSignatures": 22,
       "errorCode": null,
-      "lastSuccessfulAt": "2026-12-26T08:47:50.611498+00:00"
+      "lastSuccessfulAt": "2026-12-26T16:29:20.340715+00:00"
     }
   },
   "supplyBreakdown": {
     "method": "fixed-mint-minus-current-supply",
     "dataStatus": "verified",
     "totalMintedRaw": "100000000000000000",
-    "currentSupplyRaw": "49311337521280638",
-    "burnedRaw": "50688662478719362",
-    "asOfSlot": 486135672,
-    "observedAt": "2026-12-26T08:47:50.546084+00:00",
+    "currentSupplyRaw": "49311336481017704",
+    "burnedRaw": "50688663518982296",
+    "asOfSlot": 486263953,
+    "observedAt": "2026-12-26T16:29:20.248985+00:00",
     "issuanceBasis": "user-confirmed-solscan-single-mint-and-revoked-mint-authority",
     "issuanceConfirmedDate": "2026-11-22"
   },
   "historyReconciliation": {
-    "recordedBurnedRaw": "50688662478719362",
-    "historyThroughSlot": 486135672,
-    "historyUpdatedAt": "2026-12-26T08:48:58.234695+00:00",
+    "recordedBurnedRaw": "50688663518982296",
+    "historyThroughSlot": 486263953,
+    "historyUpdatedAt": "2026-12-26T16:29:54.679105+00:00",
     "completeHistoryProven": false,
     "status": "matched",
-    "asOfSlot": 486135672,
-    "expectedBurnedRaw": "50688662478719362",
+    "asOfSlot": 486263953,
+    "expectedBurnedRaw": "50688663518982296",
     "differenceRaw": "0"
   },
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-26T08:47:50.546084+00:00",
+  "lastUpdated": "2026-12-26T16:29:20.248985+00:00",
   "mint": "FpECzw6x8RG4VBXfnVg3UJd8pq9CCxJUSWCKb4gebq8B",
   "decimals": 6,
   "token": {
@@ -3568,11 +3575,11 @@
     "initialized": true,
     "mintAuthority": null,
     "freezeAuthority": null,
-    "rawSupply": "49311337521280638",
-    "supplySlot": 486135672,
-    "accountSlot": 486135672,
-    "blockTime": 1798274868,
-    "observedAt": "2026-12-26T08:47:50.546084+00:00",
+    "rawSupply": "49311336481017704",
+    "supplySlot": 486263953,
+    "accountSlot": 486263953,
+    "blockTime": 1798302558,
+    "observedAt": "2026-12-26T16:29:20.248985+00:00",
     "dataSource": "Solana finalized RPC getAccountInfo",
     "name": "NYANMARU COIN",
     "symbol": "NYAN",
@@ -3599,7 +3606,7 @@
       "initializedAt": "2026-11-14T01:15:09.729165+00:00",
       "completeness": "prospective-contiguous-only"
     },
-    "monitoringThroughSlot": 486135672
+    "monitoringThroughSlot": 486263953
   },
   "burns": [
     {
@@ -13561,9 +13568,29 @@
       "explorerUrl": "https://solscan.io/tx/3HK3PgsU7pzr3Rv4hNMae8Hu41BK2roV9Ti5SPSiqwP65VnmSoLt1BWrbQF7gYy6yB6Yp4HfVsbJ1aB2xguzzhi",
       "verification": "rpc-instruction",
       "dataSource": "Solana finalized RPC"
+    },
+    {
+      "id": "2LCxtw5Y9N1jkKpvSfnrouUehVQm8PKeEnXL18QuARBZtrzsoHB5zgcTNxTy5ZtKDYpT9waMAxF7KxuxvrrBxo9o:7:top",
+      "signature": "2LCxtw5Y9N1jkKpvSfnrouUehVQm8PKeEnXL18QuARBZtrzsoHB5zgcTNxTy5ZtKDYpT9waMAxF7KxuxvrrBxo9o",
+      "slot": 486219541,
+      "blockTime": 1798292965,
+      "mint": "FpECzw6x8RG4VBXfnVg3UJd8pq9CCxJUSWCKb4gebq8B",
+      "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "sourceTokenAccount": "93gY8ZUHd9Z54UitE4MpaK3xHLHC1axBwfWAqjdcMQk9",
+      "destinationTokenAccount": null,
+      "authority": "AnNzQQmYstoVtooLiLrzKJTAhgzVsYAw9x7X1qD3PdrX",
+      "instructionType": "burn",
+      "outerInstructionIndex": 7,
+      "innerInstructionIndex": null,
+      "rawAmount": "1040262934",
+      "decimals": 6,
+      "status": "finalized-success",
+      "explorerUrl": "https://solscan.io/tx/2LCxtw5Y9N1jkKpvSfnrouUehVQm8PKeEnXL18QuARBZtrzsoHB5zgcTNxTy5ZtKDYpT9waMAxF7KxuxvrrBxo9o",
+      "verification": "rpc-instruction",
+      "dataSource": "Solana finalized RPC"
     }
   ],
-  "totalRawBurned": "50688662478719362",
+  "totalRawBurned": "50688663518982296",
   "supplyHistory": [
     {
       "utcDate": "2026-11-14",
@@ -13805,11 +13832,11 @@
     },
     {
       "utcDate": "2026-12-26",
-      "rawSupply": "49311337521280638",
-      "supplySlot": 486135672,
-      "blockTime": 1798274868,
-      "observedAt": "2026-12-26T08:47:50.546084+00:00"
+      "rawSupply": "49311336481017704",
+      "supplySlot": 486263953,
+      "blockTime": 1798302558,
+      "observedAt": "2026-12-26T16:29:20.248985+00:00"
     }
   ],
-  "checkpointUpdatedAt": "2026-12-26T08:48:58.234695+00:00"
+  "checkpointUpdatedAt": "2026-12-26T16:29:54.679105+00:00"
 }
